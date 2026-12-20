@@ -8,7 +8,7 @@ TEXT = "The ice tray has been empty since Tuesday. Tonight he filled it with cof
 
 
 def output_dir() -> str:
-    return os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    return os.environ.get("MAKEFUN_OUTPUT_DIR", os.environ.get("OUTPUT_DIR", "/output"))
 
 
 def main() -> None:
